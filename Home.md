@@ -17,6 +17,6 @@ printf("a");
 # head1
 
 - [ ] check1
-
+- [x] check1
 
 [tohead](#head0)
